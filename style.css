@@ -2,72 +2,19 @@ body {
   background-color: #5a716a;
 }
 
-/*.me {
-  position: relative;
-  border: #5a716a;
-  width: 800px;
-  left: 1460px;
-  top: 441px;
-}*/
-
-.upperfrontpage {
-  background-color: #3b514a;
-  color: #f6ebab;
-  padding: 25px 0px 25px 0px;
+.herosection {
   display: flex;
   justify-content: center;
-  gap: 200px;
+}
+
+.upperfrontpage {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 100px;
 }
 
 .aperaturelogo {
-  width: 85px;
-}
-
-.herosection {
-  display: flex;
-}
-
-.maintext {
-  position: relative;
-  font-family: Audiowide;
-}
-
-.maintext1 {
-  color: #fef6c9;
-  margin-right: 0px;
-  margin-left: 150px;
-  padding: 0px;
-  line-height: 0.9;
-}
-
-.maintext2 {
-  color: #f6ebab;
-}
-
-.star1 {
-  position: relative;
-  width: 50%;
-  left: 900px;
-  top: 0px;
-  z-index: 2;
-}
-
-.star2 {
-  position: relative;
-  width: 60%;
-  bottom: 1245px;
-  left: 800px;
-  z-index: 1;
-}
-
-.frontpagephoto {
-  position: relative;
-}
-
-.tornpaper {
-  position: absolute;
-  width: 3400px;
-  top: 1100px;
-  left: -700px;
-  z-index: 2;
+  width: 100px;
+  height: 100px;
 }
