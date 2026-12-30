@@ -1,17 +1,29 @@
 body {
   background-color: #5a716a;
+  background-image: url("noise.svg");
+  background-repeat: repeat;
+  background-size: 180px 180px;
 }
 .upperfrontpage {
   background-color: #3b514a;
   color: #f6ebab;
-  padding: 50px 0px 50 px 0px;
+  padding: 50px 0px 50px 0px;
   display: flex;
   justify-content: center;
   gap: 200px;
 }
 
+span {
+  font-size: 55px;
+  color: #f6ebab;
+}
+
+button {
+  background-color: #3b514a;
+  border: 0px;
+}
 .aperaturelogo {
-  width: 85px;
+  width: 120px;
 }
 
 .herosection {
@@ -24,15 +36,21 @@ body {
 }
 
 .maintext1 {
+  position: relative;
+  font-family: "Audiowide", sans-serif;
   color: #fef6c9;
-  margin-right: 0px;
-  margin-left: 150px;
   padding: 0px;
-  line-height: 0.9;
+  line-height: 1.3;
+  left: 250px;
 }
 
 .maintext2 {
   color: #f6ebab;
+  white-space: nowrap;
+  padding-left: 0px;
+  position: relative;
+  left: 250px;
+  top: -120px;
 }
 
 .frontpagephoto {
@@ -47,26 +65,88 @@ body {
   z-index: 4;
 }
 
-.Me {
+.camera {
   position: relative;
+  padding: 0px;
+  bottom: 4850px;
+  right: 1546px;
+  z-index: 3;
+}
+.Me {
+  position: absolute;
   width: 1500px;
   top: 500px;
-  left: 1278px;
+  left: 750px;
   z-index: 3;
 }
 
 .star1 {
   position: relative;
-  width: 70%;
-  bottom: 1800px;
-  left: 1000px;
+  width: 41%;
+  left: 500px;
+  bottom: 250px;
   z-index: 2;
 }
 
 .star2 {
   position: relative;
-  width: 70%;
-  bottom: 4000px;
-  left: 1000px;
+  width: 41%;
+  bottom: 300px;
+  right: 1650px;
   z-index: 1;
+}
+
+.film {
+  position: relative;
+  bottom: 2800px;
+  right: 2100px;
+  z-index: 0;
+}
+
+.aboutme {
+  position: relative;
+}
+
+.aboutmepic {
+  position: relative;
+}
+
+.aboutmetext {
+  position: absolute;
+  font-family: "Audiowide", sans-serif;
+  color: #fef6c9;
+  bottom: 4100px;
+  left: 2600px;
+}
+
+.aboutmetext2 {
+  position: absolute;
+  font-family: "Orbitron", sans-serif;
+  color: #f6ebab;
+  text-align: right;
+  width: 170%;
+  right: 10px;
+  font-size: 50px;
+}
+
+.aboutme1 {
+  position: absolute;
+  width: 20%;
+  bottom: 3000px;
+  left: 700px;
+  z-index: 2;
+}
+
+.aboutme2 {
+  position: absolute;
+  width: 20%;
+  bottom: 3000px;
+  left: 200px;
+  z-index: 1;
+}
+
+.breaklineaboutme {
+  position: relative;
+  left: 148px;
+  bottom: 2600px;
 }
