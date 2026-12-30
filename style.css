@@ -150,3 +150,42 @@ button {
   left: 148px;
   bottom: 2600px;
 }
+
+.gallery {
+  position: relative;
+  color: #fef6c9;
+  font-family: "Audiowide", sans-serif;
+  bottom: 2540px;
+  left: 200px;
+}
+
+.mybest {
+  position: relative;
+  display: flex;
+}
+
+.mybesttext {
+  position: absolute;
+  color: #fef6c9;
+  font-family: "Audiowide", sans-serif;
+  bottom: 2350px;
+  left: 200px;
+}
+
+.crown {
+  position: absolute;
+  bottom: 1750px;
+  left: 2350px;
+}
+
+.mybestpic {
+  position: absolute;
+  bottom: 400px;
+  left: 150px;
+}
+
+.breaklinemybest {
+  position: relative;
+  left: 148px;
+  bottom: 300px;
+}
