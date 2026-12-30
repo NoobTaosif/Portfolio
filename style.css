@@ -1,20 +1,72 @@
 body {
   background-color: #5a716a;
 }
-
-.herosection {
-  display: flex;
-  justify-content: center;
-}
-
 .upperfrontpage {
+  background-color: #3b514a;
+  color: #f6ebab;
+  padding: 50px 0px 50 px 0px;
   display: flex;
-  flex-direction: row;
   justify-content: center;
-  gap: 100px;
+  gap: 200px;
 }
 
 .aperaturelogo {
-  width: 100px;
-  height: 100px;
+  width: 85px;
+}
+
+.herosection {
+  display: flex;
+}
+
+.maintext {
+  position: relative;
+  font-family: Audiowide;
+}
+
+.maintext1 {
+  color: #fef6c9;
+  margin-right: 0px;
+  margin-left: 150px;
+  padding: 0px;
+  line-height: 0.9;
+}
+
+.maintext2 {
+  color: #f6ebab;
+}
+
+.frontpagephoto {
+  position: relative;
+}
+
+.tornpaper {
+  position: absolute;
+  width: 7000px;
+  top: 1500px;
+  right: -200px;
+  z-index: 4;
+}
+
+.Me {
+  position: relative;
+  width: 1500px;
+  top: 500px;
+  left: 1278px;
+  z-index: 3;
+}
+
+.star1 {
+  position: relative;
+  width: 70%;
+  bottom: 1800px;
+  left: 1000px;
+  z-index: 2;
+}
+
+.star2 {
+  position: relative;
+  width: 70%;
+  bottom: 4000px;
+  left: 1000px;
+  z-index: 1;
 }
