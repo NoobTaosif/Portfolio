@@ -340,3 +340,39 @@ button {
   top: 10800px;
   left: 148px;
 }
+
+.random {
+  position: relative;
+}
+
+.randomtext {
+  position: absolute;
+  color: #fef6c9;
+  font-family: "Audiowide", sans-serif;
+  top: 10750px;
+  left: 150px;
+}
+
+.hand {
+  position: absolute;
+  transform: scaleX(-1);
+  top: 10800px;
+  left: 2700px;
+}
+
+.board {
+  position: absolute;
+  transform: scaleX(-1);
+  top: 12200px;
+  right: 3200px;
+}
+
+.randompic {
+  position: absolute;
+  top: 11150px;
+  left: 100px;
+}
+
+.breaklinerandom {
+  position: absolute;
+}
