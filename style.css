@@ -280,3 +280,34 @@ button {
   left: 148px;
   top: 6200px;
 }
+
+.event {
+  position: relative;
+}
+
+.eventtext {
+  position: absolute;
+  color: #fef6c9;
+  font-family: "Audiowide", sans-serif;
+  top: 6150px;
+  left: 150px;
+}
+
+.mic {
+  position: absolute;
+  top: 6350px;
+  left: 2600px;
+}
+
+.eventpic {
+  position: absolute;
+  width: 3000px;
+  top: 6700px;
+  left: 140px;
+}
+
+.breaklineevent {
+  position: absolute;
+  top: 8500px;
+  left: 148px;
+}
