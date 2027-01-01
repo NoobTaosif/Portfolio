@@ -311,3 +311,32 @@ button {
   top: 8500px;
   left: 148px;
 }
+
+.wildlife {
+  position: relative;
+}
+
+.wildlifetext {
+  position: absolute;
+  color: #fef6c9;
+  font-family: "Audiowide", sans-serif;
+  top: 8450px;
+  left: 1850px;
+}
+
+.bird {
+  position: absolute;
+  top: 8700px;
+}
+
+.wildlifepic {
+  position: absolute;
+  top: 9000px;
+  left: 900px;
+}
+
+.breaklinewildlife {
+  position: absolute;
+  top: 10800px;
+  left: 148px;
+}
