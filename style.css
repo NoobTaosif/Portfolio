@@ -220,3 +220,63 @@ button {
   left: 148px;
   top: 2800px;
 }
+
+.mobilephotography {
+  position: relative;
+}
+
+.mobiletext {
+  position: absolute;
+  color: #fef6c9;
+  font-family: "Audiowide", sans-serif;
+  top: 910px;
+  left: 150px;
+}
+
+.mobile {
+  position: absolute;
+  top: 930px;
+  left: 2700px;
+}
+
+.mobilepic {
+  position: absolute;
+  top: 1500px;
+  left: 120px;
+}
+
+.breaklinemobile {
+  position: absolute;
+  left: 148px;
+  top: 3800px;
+}
+
+.street {
+  position: relative;
+}
+
+.streettext {
+  position: absolute;
+  color: #fef6c9;
+  font-family: "Audiowide", sans-serif;
+  top: 3780px;
+  left: 1850px;
+}
+
+.lamppost {
+  position: absolute;
+  top: 4300px;
+  left: 20px;
+}
+
+.streetpic {
+  position: absolute;
+  top: 4450px;
+  left: 1200px;
+}
+
+.breaklinestreet {
+  position: absolute;
+  left: 148px;
+  top: 6200px;
+}
